@@ -1,0 +1,116 @@
+{
+  "brand": "San Carnes",
+  "direction": "Craft Halo B.2",
+  "status": "preferred provisional",
+  "colors": [
+    {
+      "token": "burgundy",
+      "name": "Burgundy",
+      "hex": "#8B1E2D",
+      "rgb": [
+        139,
+        30,
+        45
+      ],
+      "cmyk_approx_percent": [
+        0,
+        78,
+        68,
+        45
+      ],
+      "role": "core",
+      "usage": "Primary logo, headings, calls to action"
+    },
+    {
+      "token": "gold",
+      "name": "Gold",
+      "hex": "#F2B123",
+      "rgb": [
+        242,
+        177,
+        35
+      ],
+      "cmyk_approx_percent": [
+        0,
+        27,
+        86,
+        5
+      ],
+      "role": "core",
+      "usage": "Halo, accents, highlights; use dark text on gold"
+    },
+    {
+      "token": "cream",
+      "name": "Cream",
+      "hex": "#F9F1E3",
+      "rgb": [
+        249,
+        241,
+        227
+      ],
+      "cmyk_approx_percent": [
+        0,
+        3,
+        9,
+        2
+      ],
+      "role": "core",
+      "usage": "Primary background"
+    },
+    {
+      "token": "dark-brown",
+      "name": "Dark brown",
+      "hex": "#4A2C20",
+      "rgb": [
+        74,
+        44,
+        32
+      ],
+      "cmyk_approx_percent": [
+        0,
+        41,
+        57,
+        71
+      ],
+      "role": "core",
+      "usage": "Body text and supporting details"
+    },
+    {
+      "token": "white",
+      "name": "White",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cmyk_approx_percent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "role": "functional-neutral",
+      "usage": "Functional neutral; inverted logo and clean backgrounds"
+    },
+    {
+      "token": "black",
+      "name": "Black",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "cmyk_approx_percent": [
+        0,
+        0,
+        0,
+        100
+      ],
+      "role": "functional-neutral",
+      "usage": "Functional neutral; monochrome printing"
+    }
+  ],
+  "cmyk_note": "Mathematical estimates, not ICC-profile print specifications."
+}

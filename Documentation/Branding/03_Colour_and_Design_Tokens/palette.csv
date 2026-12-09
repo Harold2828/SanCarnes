@@ -1,0 +1,7 @@
+token,name,HEX,R,G,B,C%,M%,Y%,K%,role,usage
+burgundy,Burgundy,#8B1E2D,139,30,45,0,78,68,45,core,"Primary logo, headings, calls to action"
+gold,Gold,#F2B123,242,177,35,0,27,86,5,core,"Halo, accents, highlights; use dark text on gold"
+cream,Cream,#F9F1E3,249,241,227,0,3,9,2,core,Primary background
+dark-brown,Dark brown,#4A2C20,74,44,32,0,41,57,71,core,Body text and supporting details
+white,White,#FFFFFF,255,255,255,0,0,0,0,functional-neutral,Functional neutral; inverted logo and clean backgrounds
+black,Black,#000000,0,0,0,0,0,0,100,functional-neutral,Functional neutral; monochrome printing

@@ -1,0 +1,16 @@
+/* San Carnes — Craft Halo B.2; provisional digital token layer. */
+:root {
+  --sc-burgundy: #8B1E2D;
+  --sc-gold: #F2B123;
+  --sc-cream: #F9F1E3;
+  --sc-dark-brown: #4A2C20;
+  --sc-white: #FFFFFF;
+  --sc-black: #000000;
+  --sc-color-text: var(--sc-dark-brown);
+  --sc-color-background: var(--sc-cream);
+  --sc-color-primary: var(--sc-burgundy);
+  --sc-color-accent: var(--sc-gold);
+  --sc-font-heading: Georgia, "Times New Roman", serif;
+  --sc-font-body: "Segoe UI", Arial, sans-serif;
+}
+

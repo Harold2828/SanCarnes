@@ -1,0 +1,18 @@
+# Operating-system and editor artefacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tooling output
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+

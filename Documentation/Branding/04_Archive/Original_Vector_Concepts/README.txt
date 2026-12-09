@@ -1,0 +1,2 @@
+BCD-001 | Preliminary visual concepts | Not approved for commercial use.
+A Precision; B Craft; C Partnership. SVG artwork consists of editable vector paths, with outlined lettering; PNG exports have transparent backgrounds. White variants are intended for dark backgrounds. No trademark search or legal clearance for the artwork has been completed. Fonts used: Inter (or Lato fallback), DejaVu Serif, Lato. No font files are distributed.
