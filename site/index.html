@@ -3,9 +3,20 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="San Carnes prepara y congela productos cárnicos estandarizados para vendedores de comida callejera y pequeños negocios de alimentos en Bucaramanga.">
+    <meta name="description" content="Productos cárnicos preparados y congelados para puestos de comida y pequeños negocios en Bucaramanga y su área metropolitana. Solicita una cotización por WhatsApp.">
     <meta name="theme-color" content="#8B1E2D">
-    <title>San Carnes | Comida preparada y congelada para negocios</title>
+    <title>San Carnes | Productos cárnicos congelados para negocios en Bucaramanga</title>
+    <link rel="canonical" href="https://sancarnes-site.vercel.app/">
+    <meta property="og:title" content="San Carnes | Productos cárnicos congelados para negocios en Bucaramanga">
+    <meta property="og:description" content="Productos cárnicos preparados y congelados para puestos de comida y pequeños negocios en Bucaramanga y su área metropolitana. Solicita una cotización por WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sancarnes-site.vercel.app/">
+    <meta property="og:image" content="https://sancarnes-site.vercel.app/assets/brand/icons/android-chrome-512x512.png">
+    <meta property="og:locale" content="es_CO">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="San Carnes | Productos cárnicos congelados para negocios en Bucaramanga">
+    <meta name="twitter:description" content="Productos cárnicos preparados y congelados para puestos de comida y pequeños negocios en Bucaramanga y su área metropolitana. Solicita una cotización por WhatsApp.">
+    <meta name="twitter:image" content="https://sancarnes-site.vercel.app/assets/brand/icons/android-chrome-512x512.png">
     <link rel="icon" href="assets/brand/icons/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/icons/favicon-16x16.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icons/favicon-32x32.png">
@@ -27,164 +38,199 @@
             <span class="brand-tag">Preparar · Congelar · Servir</span>
           </span>
         </a>
-        <nav aria-label="Navegación principal">
+        <button type="button" class="nav-toggle" hidden aria-expanded="false" aria-controls="navegacion-principal">Menú</button>
+        <nav id="navegacion-principal" class="site-nav" aria-label="Navegación principal">
           <ul class="nav-list">
-            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#comprar">Cómo comprar</a></li>
+            <li><a href="#calidad">Calidad</a></li>
             <li><a href="#nosotros">Nosotros</a></li>
-            <li><a href="#proposito">Propósito</a></li>
-            <li><a href="#servimos">Para quién</a></li>
-            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
+        <a class="button button-primary header-cta" href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">Solicitar cotización por WhatsApp</a>
       </div>
     </header>
 
-    <main id="contenido">
+    <main id="contenido" tabindex="-1">
       <section class="hero" id="inicio" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Desde Bucaramanga para negocios de alimentos</p>
-            <h1 id="hero-title">Preparamos y congelamos la base de tu negocio.</h1>
-            <p class="hero-lede">Productos cárnicos estandarizados para vendedores de comida callejera y pequeños negocios. La preparación de fondo ya viene hecha; tú la integras al servicio.</p>
+            <p class="eyebrow">Bucaramanga y su área metropolitana</p>
+            <h1 id="hero-title">Productos cárnicos preparados y congelados para tu negocio.</h1>
+            <p class="hero-lede">Para puestos de comida y pequeños negocios. La base se prepara y se congela; tu negocio la integra al servicio.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#proceso">Ver el proceso <span aria-hidden="true">↓</span></a>
-              <a class="text-link" href="#servimos">A quién va dirigido <span aria-hidden="true">↗</span></a>
+              <a class="button button-primary" href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">Solicitar cotización por WhatsApp</a>
+              <a class="text-link" href="#productos">Ver productos</a>
             </div>
           </div>
-          <figure class="hero-visual" aria-hidden="true">
+          <figure class="hero-visual">
             <div class="icon-stage">
-              <img src="assets/brand/san-carnes-icon-white.png" alt="" width="1254" height="1254">
+              <img src="assets/brand/san-carnes-icon-white.svg" alt="" width="1254" height="1254" decoding="async" fetchpriority="high">
             </div>
-            <figcaption>
-              <span>Base lista para el servicio</span>
-              <span>Bucaramanga · Colombia</span>
-            </figcaption>
+            <figcaption>Marca San Carnes. La foto del producto se publicará cuando esté aprobada.</figcaption>
           </figure>
         </div>
       </section>
 
-      <section class="process-section" id="proceso" aria-labelledby="proceso-title">
-        <div class="container process-band">
-          <div class="process-card">
-            <div class="process-intro">
-              <p class="eyebrow">01 · El proceso</p>
-              <h2 id="proceso-title">De nuestra cocina al congelador, y del congelador a tu servicio.</h2>
+      <section class="section section-surface" id="proceso" aria-labelledby="proceso-title">
+        <div class="container">
+          <span id="proposito" class="anchor-alias"></span>
+          <div class="section-intro">
+            <p class="eyebrow">El modelo</p>
+            <h2 id="proceso-title">Preparamos, congelamos y tú sirves.</h2>
+          </div>
+          <ol class="steps">
+            <li>
+              <h3>Preparamos</h3>
+              <p>Armamos productos cárnicos con un estándar claro, pensados para repetirse en la rutina de un negocio de alimentos.</p>
+            </li>
+            <li>
+              <h3>Congelamos</h3>
+              <p>Conservamos esa base en frío para que llegue lista para entrar en la operación, sin rehacerla desde cero.</p>
+            </li>
+            <li>
+              <h3>Tú sirves</h3>
+              <p>La integras a tu preparación del día y te concentras en el plato, el puesto y la experiencia del cliente.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="productos" aria-labelledby="productos-title">
+        <div class="container prose">
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="productos-title">Productos</h2>
+          <p class="pending-note">Catálogo pendiente de publicación. Esta página no muestra fichas, presentaciones, estado de preparación ni precios hasta que estén aprobados.</p>
+          <p>Si tienes un puesto o un pequeño negocio de alimentos en Bucaramanga o su área metropolitana, puedes consultar la disponibilidad actual y pedir una cotización.</p>
+          <a class="button button-primary" href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">Solicitar cotización por WhatsApp</a>
+        </div>
+      </section>
+
+      <section class="section section-surface" id="calidad" aria-labelledby="calidad-title">
+        <div class="container prose">
+          <p class="eyebrow">Transparencia</p>
+          <h2 id="calidad-title">Calidad y transparencia</h2>
+          <p>San Carnes prepara la base cárnica, la congela y el negocio la integra a su servicio. Lo que sigue es lo que esta página puede afirmar hoy.</p>
+          <dl class="facts">
+            <div>
+              <dt>Quién</dt>
+              <dd>San Carnes, startup en Bucaramanga.</dd>
             </div>
-            <ol class="process-steps">
-              <li>
-                <span class="number">01</span>
-                <h3>Preparamos</h3>
-                <p>Armamos productos cárnicos con un estándar claro, pensados para repetirse en la rutina de un negocio de alimentos.</p>
-              </li>
-              <li>
-                <span class="number">02</span>
-                <h3>Congelamos</h3>
-                <p>Conservamos esa base en frío para que llegue lista para entrar en la operación, sin rehacerla desde cero.</p>
-              </li>
-              <li>
-                <span class="number">03</span>
-                <h3>Tú sirves</h3>
-                <p>La integras a tu preparación del día y te concentras en el plato, el puesto y la experiencia del cliente.</p>
-              </li>
-            </ol>
+            <div>
+              <dt>Para quién</dt>
+              <dd>Puestos de comida y pequeños negocios de alimentos.</dd>
+            </div>
+            <div>
+              <dt>Contacto</dt>
+              <dd>WhatsApp <a href="tel:+573148244496">+57 314 824 4496</a> y <a href="mailto:sancarnes156@gmail.com">sancarnes156@gmail.com</a>.</dd>
+            </div>
+            <div>
+              <dt>Pendiente de publicación</dt>
+              <dd>Fotos de producto, fichas, instrucciones de manejo, precios, certificaciones y condiciones de entrega. No se publican hasta que estén aprobadas.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="comprar" aria-labelledby="comprar-title">
+        <div class="container">
+          <span id="ubicacion" class="anchor-alias"></span>
+          <div class="section-intro prose">
+            <p class="eyebrow">Pedido</p>
+            <h2 id="comprar-title">Cómo comprar</h2>
+            <p>El camino es una consulta, luego una cotización y solo después un acuerdo. Abrir WhatsApp no confirma el pedido.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <h3>Consulta</h3>
+              <p>Escríbenos por WhatsApp o por correo. Indica el municipio, el tipo de negocio y qué necesitas preparar.</p>
+            </li>
+            <li>
+              <h3>Cotización</h3>
+              <p>Confirmamos producto, cantidad y precio. El pedido mínimo, la cobertura, el plazo, el pago y el costo de la entrega se definen en esa cotización. Esos datos todavía no están publicados.</p>
+            </li>
+            <li>
+              <h3>Acuerdo</h3>
+              <p>Si aceptas la cotización, se acuerdan cantidad, pago y entrega. Hasta ese acuerdo no hay un pedido confirmado.</p>
+            </li>
+          </ol>
+          <div class="prose place-block">
+            <p class="place-badge">Bucaramanga y su área metropolitana · Santander</p>
+            <p>Ese es el mercado inicial. La cobertura de cada entrega se confirma en la cotización.</p>
           </div>
         </div>
       </section>
 
-      <section class="section section-light" id="nosotros" aria-labelledby="nosotros-title">
-        <div class="container split-grid">
-          <div class="section-heading">
-            <p class="eyebrow">02 · Nosotros</p>
-            <h2 id="nosotros-title">Una base congelada para servir con más claridad.</h2>
+      <section class="section section-surface" id="nosotros" aria-labelledby="nosotros-title">
+        <div class="container">
+          <span id="servimos" class="anchor-alias"></span>
+          <div class="section-intro prose">
+            <p class="eyebrow">Nosotros</p>
+            <h2 id="nosotros-title">Para quienes venden comida todos los días.</h2>
+            <p>San Carnes es una startup colombiana. El producto es una base de trabajo para operaciones pequeñas, no para la despensa de la casa.</p>
           </div>
-          <div class="section-copy">
-            <p>San Carnes es una startup colombiana. Producimos, congelamos y distribuimos productos cárnicos estandarizados para quienes venden comida todos los días.</p>
-            <dl class="facts">
-              <div>
-                <dt>Qué hacemos</dt>
-                <dd>Preparamos la base y la congelamos.</dd>
-              </div>
-              <div>
-                <dt>Para quién</dt>
-                <dd>Puestos de comida y pequeños negocios.</dd>
-              </div>
-              <div>
-                <dt>Para qué</dt>
-                <dd>Menos preparación de fondo antes del servicio.</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-burgundy" id="proposito" aria-labelledby="proposito-title">
-        <div class="container purpose-grid">
-          <div class="purpose-intro">
-            <p class="eyebrow eyebrow-gold">03 · Nuestro propósito</p>
-            <h2 id="proposito-title">Más orden en el día, antes de abrir.</h2>
-            <p>Congelar la preparación es una forma de dejar resuelta la base. El negocio abre con un producto uniforme y menos pasos por delante.</p>
-          </div>
-          <div class="purpose-list" role="list" aria-label="Beneficios del modelo">
-            <article role="listitem">
-              <span class="number">01</span>
-              <h3>Estándares</h3>
-              <p>La misma base, servicio tras servicio, porque el producto ya viene preparado con un criterio único.</p>
-            </article>
-            <article role="listitem">
-              <span class="number">02</span>
-              <h3>Conveniencia</h3>
-              <p>Menos trabajo de preparación antes de atender. El tiempo se va a cocinar, armar y servir.</p>
-            </article>
-            <article role="listitem">
-              <span class="number">03</span>
-              <h3>Eficiencia</h3>
-              <p>Una operación más ordenada y un uso más cuidadoso de los alimentos, con porciones pensadas para el negocio.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-cream" id="servimos" aria-labelledby="servimos-title">
-        <div class="container audience-grid">
-          <div class="audience-intro">
-            <p class="eyebrow">04 · A quién servimos</p>
-            <h2 id="servimos-title">Pensado para quienes cocinan y venden todos los días.</h2>
-            <p>No es un producto para la despensa de la casa. Es una base de trabajo para operaciones pequeñas que necesitan constancia.</p>
-          </div>
-          <div class="audience-cards">
-            <article class="audience-card">
-              <span class="card-number" aria-hidden="true">01</span>
+          <div class="cards">
+            <article class="card">
               <h3>Vendedores de comida callejera</h3>
-              <p>El puesto no da espera. Una base preparada y congelada ayuda a sostener el ritmo sin armar todo desde el principio en cada servicio.</p>
-              <p class="card-result">Entra al día de trabajo ya porcionada.</p>
+              <p>Puestos que necesitan una base lista para entrar al servicio del día.</p>
             </article>
-            <article class="audience-card">
-              <span class="card-number" aria-hidden="true">02</span>
+            <article class="card">
               <h3>Pequeños negocios de alimentos</h3>
-              <p>Para cocinas con poco espacio y poco tiempo, donde simplificar la preparación también ayuda a cuidar el producto.</p>
-              <p class="card-result">Menos preparación antes de atender.</p>
+              <p>Cocinas cortas de espacio y de tiempo, que integran la base a su propia preparación.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section location-section" id="ubicacion" aria-labelledby="ubicacion-title">
-        <div class="container location-card">
-          <div class="location-heading">
-            <p class="eyebrow eyebrow-gold">05 · Enfoque geográfico</p>
-            <h2 id="ubicacion-title">El punto de partida es Bucaramanga.</h2>
+      <section class="section" id="preguntas" aria-labelledby="preguntas-title">
+        <div class="container">
+          <div class="section-intro">
+            <p class="eyebrow">Preguntas</p>
+            <h2 id="preguntas-title">Antes de escribir</h2>
           </div>
-          <div class="location-copy">
-            <p>El mercado inicial de San Carnes es Bucaramanga y su área metropolitana. Desde aquí preparamos y congelamos la base para los negocios de alimentos de la región.</p>
-            <span class="location-badge"><span aria-hidden="true">●</span> Santander, Colombia</span>
+          <div class="faq">
+            <details>
+              <summary>¿Cómo pido una cotización?</summary>
+              <p>Escribe por <a href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">WhatsApp</a> o por <a href="mailto:sancarnes156@gmail.com">correo</a>. Indica el municipio, el tipo de negocio y qué necesitas. Te respondemos con disponibilidad y condiciones. El mensaje no confirma un pedido.</p>
+            </details>
+            <details>
+              <summary>¿Dónde están los productos y los precios?</summary>
+              <p>El catálogo y los precios están pendientes de publicación. No mostramos fichas provisionales. La cotización indica el producto, la presentación y el precio cuando ya estén definidos.</p>
+            </details>
+            <details>
+              <summary>¿En qué estado llega el producto y cómo se conserva?</summary>
+              <p>El estado de preparación, el manejo y la conservación se confirman por producto. Esos datos todavía no están en esta página.</p>
+            </details>
+            <details>
+              <summary>¿Cuál es la zona, el pedido mínimo y el plazo?</summary>
+              <p>El mercado inicial es Bucaramanga y su área metropolitana. El pedido mínimo, la cobertura, el plazo y el costo de cada entrega se confirman en la cotización.</p>
+            </details>
+            <details>
+              <summary>¿Qué pasa después de la cotización?</summary>
+              <p>Si aceptas la cotización, se acuerdan cantidad, pago y entrega. Hasta ese acuerdo, no hay un pedido confirmado.</p>
+            </details>
+            <details>
+              <summary>¿A quién le escribo?</summary>
+              <p>A San Carnes, por WhatsApp al <a href="tel:+573148244496">+57 314 824 4496</a> o al correo <a href="mailto:sancarnes156@gmail.com">sancarnes156@gmail.com</a>.</p>
+            </details>
           </div>
+        </div>
+      </section>
+
+      <section class="section band-primary" id="contacto" aria-labelledby="contacto-title">
+        <div class="container prose">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title">Solicita una cotización</h2>
+          <p>Cuéntanos el municipio, el tipo de negocio de alimentos y qué necesitas. Respondemos con la disponibilidad y las condiciones. Abrir el chat no confirma un pedido.</p>
+          <a class="button button-primary" href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">Solicitar cotización por WhatsApp</a>
+          <ul class="contact-list">
+            <li>WhatsApp: <a href="tel:+573148244496">+57 314 824 4496</a></li>
+            <li>Correo: <a href="mailto:sancarnes156@gmail.com">sancarnes156@gmail.com</a></li>
+          </ul>
         </div>
       </section>
     </main>
-
-    <a class="back-to-top" href="#inicio" aria-label="Volver al inicio">
-      <span aria-hidden="true">↑</span>
-    </a>
 
     <footer class="site-footer">
       <div class="container footer-inner">
@@ -192,7 +238,11 @@
           <span class="footer-name">San Carnes</span>
           <span>Productos cárnicos preparados y congelados para negocios de alimentos.</span>
         </div>
-        <p class="footer-note">Bucaramanga y su área metropolitana · Colombia</p>
+        <p class="footer-note">Bucaramanga y su área metropolitana · Santander, Colombia</p>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/573148244496?text=Hola%2C%20San%20Carnes.%20Tengo%20un%20negocio%20de%20alimentos%20en%20%5Bmunicipio%5D%20y%20me%20gustar%C3%ADa%20conocer%20sus%20productos%2C%20precios%20y%20condiciones%20de%20entrega." rel="noopener noreferrer">WhatsApp +57 314 824 4496</a></li>
+          <li><a href="mailto:sancarnes156@gmail.com">sancarnes156@gmail.com</a></li>
+        </ul>
       </div>
     </footer>
   </body>
